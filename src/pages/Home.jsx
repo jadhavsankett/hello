@@ -1,16 +1,16 @@
 import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const heroVideo = '../../../public/video.mp4'; // placeholder
-const socialshort = '../../../public/addedsound_1.mp4';
-const socialshort2 = '../../../public/Sequence.mp4';
-const socialshort3 = '../../../public/ads.mp4';
-const socialshort4 = '../../../public/so.mp4';
+const heroVideo = '/video.mp4'; // placeholder
+const socialshort = '/addedsound_1.mp4';
+const socialshort2 = '/Sequence.mp4';
+const socialshort3 = '/ads.mp4';
+const socialshort4 = '/so.mp4';
 
-const video1 = '../../../public/Fastest.mp4'; // placeholder
-const video2 = '../../../public/toking.mp4'; // placeholder 
-const video3 = '../../../public/podcasttra.mp4'; // placeholder
-const video4 = '../../../public/finalOP.mp4'; // placeholder
+const video1 = '/Fastest.mp4'; // placeholder
+const video2 = '/toking.mp4'; // placeholder
+const video3 = '/podcasttra.mp4'; // placeholder
+const video4 = '/finalOP.mp4'; // placeholder
 
 const SHOWREEL = {
     title: 'Showreel — Highlights',
@@ -27,10 +27,10 @@ const SHORT_VIDEOS = [
 ];
 
 const LONG_VIDEOS = [
-    { id: 'L1', title: 'toking head — "visual effects"', thumb: '../../../public/a.png', videoSrc: video1, length: '04:12', category: 'motion graphics' },
-    { id: 'L2', title: 'toking head: "Edit"', thumb: '../../../public/b.png', videoSrc: video2, length: '1:38', category: 'compounding' },
-    { id: 'L3', title: 'podcast trailer — "Edit"', thumb: '../../../public/c.png', videoSrc: video3, length: '04:12', category: 'hook' },
-    { id: 'L4', title: 'typography : "Edit"', thumb: '../../../public/d.png', videoSrc: video4, length: '1:38', category: 'normal cut' },
+    { id: 'L1', title: 'toking head — "visual effects"', thumb: '/a.png', videoSrc: video1, length: '04:12', category: 'motion graphics' },
+    { id: 'L2', title: 'toking head: "Edit"', thumb: '/b.png', videoSrc: video2, length: '1:38', category: 'compounding' },
+    { id: 'L3', title: 'podcast trailer — "Edit"', thumb: '/c.png', videoSrc: video3, length: '04:12', category: 'hook' },
+    { id: 'L4', title: 'typography : "Edit"', thumb: '/d.png', videoSrc: video4, length: '1:38', category: 'normal cut' },
 
 ];
 
@@ -48,7 +48,7 @@ export default function Home() {
             {/* HERO */}
             <header className="relative h-[70vh] md:h-[80vh] overflow-hidden">
                 <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover opacity-80">
-                    <source src='../../../public/hero.mp4' type="video/mp4" />
+                    <source src='/hero.mp4' type="video/mp4" />
                 </video>
                 <div className="absolute inset-0 bg-linear-to-b from-transparent via-black/30 to-black/70" />
 
@@ -195,8 +195,8 @@ export default function Home() {
                     <h2 className="text-2xl font-semibold">Motion Graphics</h2>
                     <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                         {[
-                            "../../../public/money.mp4",
-                            "../../../public/motions.mp4",
+                            "/money.mp4",
+                            "/motions.mp4",
                             "https://www.youtube.com/embed/VIDEO_ID_3"
                         ].map((url, i) => (
                             <motion.div
